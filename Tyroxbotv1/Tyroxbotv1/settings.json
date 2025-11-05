@@ -1,0 +1,48 @@
+{
+  "bot-account": {
+    "username": "nebras", 
+    "password": "",
+    "type": "online"
+  },
+
+  "server": {
+    "ip": "triggerfish.aternos.host", 
+    "port":21299 ,   
+    "version": "1.21.3"   
+  },
+
+  "position": {
+    "enabled": false,
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+
+  "utils": {
+    "auto-auth": {
+      "enabled": false,
+      "password": ""
+    },
+
+    "anti-afk": {
+      "enabled": true,
+      "sneak": true
+    },
+
+    "chat-messages": {
+      "enabled": true,
+      "repeat": true,
+      "repeat-delay": 60,
+
+      "messages": [
+        "HI",
+        "I kill all",
+        "hhhhhhhhhhhhhhhhhhhhh!"
+      ]
+    },
+
+    "chat-log": true,
+    "auto-reconnect": true,
+    "auto-recconect-delay": 5000
+  }
+}
